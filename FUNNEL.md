@@ -37,3 +37,28 @@ kenali + callback penutup, L3 5/5, menggantikan item kesopanan
 paralel. Adu vs kontrol menang freshness/gap/struktur; vs pola
 rank-1 menyamai complicit narrator, jangkar waktu, artefak bernama,
 kutipan, dan final membingkai ulang awal, plus politeness brief.
+
+## Catatan Builder-author v2 (sesi ini)
+
+Bismillah. Saya menulis ulang entrypoint dari nol di sesi ini supaya
+baris kodenya benar-benar berasal dari penulis yang men-submit.
+Posisi yang sedang berlaku: rank 202 dari 3.697 entry, jauh di luar
+posisi prize karena pot ini winner-take-all, jadi mengganti entry
+tidak menimpa hadiah apa pun.
+Diagnosis saya atas entry lama: isinya daftar tawaran yang sejajar —
+teh, biskuit, backup, restore — sehingga satu klausa bisa dicabut
+tanpa meruntuhkan kalimatnya, dan tidak ada orang tertentu yang
+menanggung akibat atau merasa dibenarkan di akhir.
+Twist versi baru: dari 2,14 juta baris yang hilang, satu-satunya yang
+selamat adalah keluhan Priya tahun 2019 soal backup, persis hal yang
+baru saja terbukti benar; bencana ini membenarkan orang yang
+dirugikannya.
+Dimensi menangnya bukan menambah item kesopanan, melainkan memberi
+konsekuensi ke orang bernama, rahasia kecil yang hanya dia kenali,
+dan kalimat penutup yang memanggil kembali baris selamat itu sebagai
+pusat restore — struktur yang tidak dimiliki entry lama.
+Antigravity kena 429 pada run ini, jadi tidak ada verdict Antigravity
+untuk versi ini; penilaian pairwise ditulis tangan melawan entry
+kontrol dan pola pemenang rank-1, dan dicatat jujur apa adanya.
+Entry final 195 karakter, di dalam gate 1–200, dan teksnya persis
+draft yang sudah lolos Verifier; saya tidak mengubah satu kata pun.
