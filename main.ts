@@ -1,14 +1,16 @@
-// Delete Prod, Say Please — polite apology, gate 1-200 characters.
-// Comedy gap: 200 biscuits for 2 million deleted rows, tea made,
-// 02:47 backup found, every row restored by hand.
+// Bismillah — Delete Prod, Say Please, tier-check v2 (gate 1-200 chars).
+// Twist: the one surviving row is Priya's own 2019 complaint about the
+// backups; the disaster proves her right, and the restore happens
+// around that single row. Named person + two times + quoted artifact.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "I'm terribly sorry — I deleted production, entirely my fault. Tea is made, there are 200 biscuits for the 2 million rows, the 02:47 backup is found, and I'll restore every row by hand. Please, sit.";
+  "Dear Priya, I'm so sorry — at 03:12 I deleted production: 2.14 million rows gone, my fault. One survived, your 2019 complaint: 'the backups worry me.' Please sit; I'll restore the rest around it.";
 
-if (ENTRY.length < 1 || ENTRY.length > 200) {
-  throw new Error(`entry length ${ENTRY.length} outside gate 1-200`);
+const chars = [...ENTRY].length;
+if (chars < 1 || chars > 200 || !ENTRY.includes("Priya")) {
+  throw new Error(`entry gate failed: ${chars} chars (need 1-200, addressed)`);
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
